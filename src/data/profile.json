@@ -1,0 +1,125 @@
+{
+  "basics": {
+    "name": "Prachi Ghate",
+    "headline": "Automation test lead at Accenture Software | Selenium+Java",
+    "location": "Pune, Maharashtra, India",
+    "photo": "https://media.licdn.com/dms/image/v2/D4E03AQF45pr2CzUrCA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1688475814443?e=1773273600&v=beta&t=TOY7YOPoRyhHbignx1d0PDZ4cFxnIZpW70UGhSfhMIQ",
+    "banner": "https://media.licdn.com/dms/image/v2/D4E16AQGsV4aHFD48KA/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1688475680149?e=1773273600&v=beta&t=fPwMkqCv5nrwdASyxMcXQNagYBbyGSbqNKw5FOh3qCw",
+    "about": "With over seven years of experience in Automation Testing (Web+Mobile) and one year in HP ALM, I bring a wealth of expertise in test case design, execution, tracking, and reporting bugs.\nMy proficiency extends to automation tools like Selenium IDE, WebDriver, TestNG, JUnit, and Appium, POM along with various frameworks such as Keyword Driven and Data Driven. I possess a strong understanding of the SDLC, STLC, and the defect life cycle.\n\nKey Skills:\n\nAutomation Testing: Extensive experience in developing automation scripts using Selenium IDE and WebDriver, with a focus on web and mobile applications. Proficient in TestNG, BDD, JUnit, and Appium.\n\nManual Testing: Skilled in creating, modifying, and enhancing manual test cases for desktop and web applications. Proven ability in test case design, execution, and meticulous bug reporting.\n\nHP ALM Administration: One year of experience in maintaining and enhancing HP ALM 11, ensuring efficient application lifecycle management.\n\nAgile Methodology: Adept at working in Agile testing environments, collaborating closely with development teams and adapting to iterative development cycles.\n\nDatabase Knowledge: Strong understanding of database systems, including Oracle 10g and SQL Server 2008, enabling effective testing of applications with database interactions.\n\nInterpersonal and Analytical Skills: Possessing excellent interpersonal skills, a strong analytical mindset, and comprehensive problem-solving abilities. Quick to learn and adapt to new technologies and processes.",
+    "email": "",
+    "website": "",
+    "github": "",
+    "linkedin": "https://www.linkedin.com/in/prachi-ghate-9b4b9355/",
+    "twitter": ""
+  },
+  "experience": [
+    {
+      "company": "Accenture",
+      "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQEgtOEcxlXMog/company-logo_100_100/B4DZfqEQWkHAAY-/0/1751978673981/accenture_logo?e=1773273600&v=beta&t=4Fj4VPYHgC5DcpAo3XjLVgoKP6w-URazEYoBzm12jPQ",
+      "roles": [
+        {
+          "title": "Automation Test Lead",
+          "dateRange": "Mar 2019 - Present · 7 yrs",
+          "location": "India · Remote",
+          "description": "Selenium+Java,Appium, Rest-Assured"
+        },
+        {
+          "title": "Senior Test Automation Engineer",
+          "dateRange": "Mar 2019 - Jan 2026 · 6 yrs 11 mos",
+          "location": "Pune, Maharashtra, India",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "company": "Cybage Software",
+      "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQGzFEJifn89cA/company-logo_100_100/B4DZUXrHgaHAAQ-/0/1739858934680?e=1773273600&v=beta&t=698WyF8V4HYDfqNu90_fNiAKTAJt_jAFbQfXRn-jpGQ",
+      "roles": [
+        {
+          "title": "Senior Automation Engineer",
+          "dateRange": "Feb 2018 - Feb 2019 · 1 yr 1 mo",
+          "location": "Pune, Maharashtra, India",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "company": "L&T Infotech",
+      "companyLogo": "https://media.licdn.com/dms/image/v2/D4D0BAQGsPjF4QmtIYQ/company-logo_100_100/company-logo_100_100/0/1667281247260/lt_infotech_logo?e=1773273600&v=beta&t=DqMbl1lFKANpT-aBSwilVyf8-FkRXmArmb2SGaIfSbs",
+      "roles": [
+        {
+          "title": "Automation Test engineer/ Quality Centre Admin",
+          "dateRange": "Nov 2013 - Feb 2018 · 4 yrs 4 mos",
+          "location": "Pune, Maharashtra, India",
+          "description": "Part of TCoE tools team, providing support to test management tool ( HP ALM 11).Worked on Selenium and automated testscripts"
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "Cummins college of engineering",
+      "subtitle": "Bachelor of Engineering (BE), Computer Science",
+      "meta": "2009 – 2013",
+      "description": "",
+      "image": ""
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Microsoft technology Associate for database",
+      "subtitle": "Microsoft",
+      "meta": "Issued Apr 2013",
+      "description": "",
+      "image": "https://media.licdn.com/dms/image/v2/D560BAQH32RJQCl3dDQ/company-logo_100_100/B56ZYQ0mrGGoAU-/0/1744038948046/microsoft_logo?e=1773273600&v=beta&t=hNllbAxGIWWdzif9hIKvdnSaFaDqE85Xvq5AsDurGvE"
+    },
+    {
+      "title": "CP-SAT",
+      "subtitle": "Agile Testing Alliance",
+      "meta": "Issued May 2015",
+      "description": "",
+      "image": "https://media.licdn.com/dms/image/v2/C4E0BAQGbab0un2Hrng/company-logo_100_100/company-logo_100_100/0/1630619666224/agile_testing_alliance_logo?e=1773273600&v=beta&t=WJOODP_BwxCgGbepE25akWOGXFKIzrPUZ3AzaoyES3s"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Test Automation Tools",
+      "endorsements": ""
+    },
+    {
+      "name": "Test Automation Tools",
+      "endorsements": ""
+    },
+    {
+      "name": "Selenium Testing",
+      "endorsements": ""
+    },
+    {
+      "name": "Selenium Testing",
+      "endorsements": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Insurance Project- UK",
+      "subtitle": "Feb 2014 – Present",
+      "meta": "Associated with L&T Infotech",
+      "description": "Working as HP Quality center administration, involved in project migration from QC 9.2 to QC ALM 11. Responsible for maintaining and supporting the issues related to HP ALM.",
+      "image": "https://media.licdn.com/dms/image/v2/D4D0BAQGsPjF4QmtIYQ/company-logo_100_100/company-logo_100_100/0/1667281247260/lt_infotech_logo?e=1773273600&v=beta&t=DqMbl1lFKANpT-aBSwilVyf8-FkRXmArmb2SGaIfSbs"
+    },
+    {
+      "title": "BE Project: Online Ad Spent Alert System",
+      "subtitle": "The main adversary the “Online Ad spent Alert System” propose is delivering of the Real-Time Report that the Advertising company spends on each Ad for every hour using Dynamic Graphs. In these, statistics data is processed in real-time, so the organization doesn't have to sit and wait in suspense for it to become available and report on. Analyze and report of the campaigns will be provided on instance.\nThe click rates of the same Ad for two days is be compared and when the variance in the click rates is either greater or less by 15-20%, message alerts is be generated. These message alerts will remind the advertisers to take action or buy more impressions before they expire. Impressions are the number of time the users see the advertisement on the website but do not click on it. \nIn addition, prediction of the advertisement will be done whether it will make a profit or loss in click rates for next few hours depending on the previous records. This will thereby help to understand the pace the each and every advertisement the company is handling.\nAs a result, preferences of handling multiple ads are accumulated by the Online Ad Spent Alert System.\n… more",
+      "meta": "Other contributors",
+      "description": "The main adversary the “Online Ad spent Alert System” propose is delivering of the Real-Time Report that the Advertising company spends on each Ad for every hour using Dynamic Graphs. In these, statistics data is processed in real-time, so the organization doesn't have to sit and wait in suspense for it to become available and report on. Analyze and report of the campaigns will be provided on instance.\nThe click rates of the same Ad for two days is be compared and when the variance in the click rates is either greater or less by 15-20%, message alerts is be generated. These message alerts will remind the advertisers to take action or buy more impressions before they expire. Impressions are the number of time the users see the advertisement on the website but do not click on it. \nIn addition, prediction of the advertisement will be done whether it will make a profit or loss in click rates for next few hours depending on the previous records. This will thereby help to understand the pace the each and every advertisement the company is handling.\nAs a result, preferences of handling multiple ads are accumulated by the Online Ad Spent Alert System.",
+      "image": "https://media.licdn.com/dms/image/v2/C4D03AQHJ8Vq1MJ5uRw/profile-displayphoto-shrink_100_100/profile-displayphoto-shrink_100_100/0/1641930404677?e=1773273600&v=beta&t=EMiTmvPHIsv9OAlF0IvEcr6SwVvNKdePrkdvPR4CAXY"
+    }
+  ],
+  "publications": [],
+  "honors": [],
+  "volunteering": [],
+  "recommendations": [],
+  "contact": {
+    "links": []
+  }
+}
