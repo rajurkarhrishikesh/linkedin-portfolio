@@ -119,12 +119,6 @@ The `dist/` folder is a fully static site. Deploy to any static host:
 npx vercel --prod
 ```
 
-### Netlify
-
-```bash
-npx netlify deploy --dir=dist --prod
-```
-
 ### GitHub Pages
 
 Push the `dist/` folder to a `gh-pages` branch, or use the GitHub Pages action.
